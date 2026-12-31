@@ -2,6 +2,8 @@
 
 When bad reviews jump, I want to know two things: which product category it is, and what customers are actually complaining about. This app answers both using real orders from Olist, a Brazilian marketplace (January 2017 to August 2018).
 
+**[Live Dashboard](https://olist-llm-triage.streamlit.app/)**
+
 ## What it does
 
 1. **Finds spikes.** For any end date, it compares each category’s bad-review rate (1 or 2 stars) over the last 14 days with the 90 days before.
